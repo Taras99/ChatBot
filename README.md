@@ -38,9 +38,7 @@ $env:OPENAI_API_KEY="your_api_key_here"
 Windows (Command Prompt)
 
 set OPENAI_API_KEY=your_api_key_here
-(You can also set this permanently in your system's environment variables.)
 
-Usage
 Run the chatbot:
 
 bash
